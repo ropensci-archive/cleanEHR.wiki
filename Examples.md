@@ -25,7 +25,10 @@ fun.list <- list("PaO2/FiO2 ratio" =  sofaMin,
                  "GCS - total"     =  sofaMin,
                  "Creatinine"      =  sofaMax)
 ```
-* call 
+* compute SOFA
 ```R
-sofa.score <- computeScore(ccd, items.sofa.code, range, score.ref, fun.list, check.items.code)
+sofa.score <- computeScore(ccd, items.sofa.code, 
+                           range, score.ref, fun.list, 
+                           check.items.code)
 ```
+![](https://github.com/UCL-HIC/data-play/blob/master/tests/plots/sofa_vs_mortality.png)
