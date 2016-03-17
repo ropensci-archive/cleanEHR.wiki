@@ -59,5 +59,17 @@ select_data_code <- as.vector(sapply(select_data, function(a) {getItemInfo(a)["N
 select_data_code
 [1] "NIHR_HIC_ICU_0108" "NIHR_HIC_ICU_0913" "NIHR_HIC_ICU_0093"
 [4] "NIHR_HIC_ICU_0398" "NIHR_HIC_ICU_0406"
+```
 
+### Retrieve data from an `ccEpisode`
+```R
+simple_table <- getEpisodeData(ep)
+# selected data; table(time, NHIC_code, value)
+simple_table <- getEpisodeData(ep, select_data_code)
+
+# time table (time, item1, item2, item3 ...)
+time_table <- getEpisodeTimeTable(ep, select_data_code)
+```
+
+### Retrieve data from a `ccRecord`
 
