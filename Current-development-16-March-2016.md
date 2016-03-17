@@ -75,4 +75,12 @@ time_table <- getEpisodeTimeTable(ep, select_data_code)
 ```R
 cctable <- ccdata2Table(ccd, select_data_code, pseudo=TRUE, file="test")
 ```
+## New record
+```R
+# new episode
+new_ep <- cEpisode()
+new_ep <- new_ep + simple_table
 
+new_record <- ccRecord()
+new_record <- new_record + new_ep
+```
