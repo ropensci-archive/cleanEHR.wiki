@@ -50,7 +50,7 @@ ccd@patients[[1]]@episode_id
 [1] 20140506 20140507
 ```
 
-# Access the data
+# Accessing the data
 ### Item name and NHIC code conversion
 ```R
 select_data <- c("Heart rate", "PaO2/FiO2 ratio", "Sex", "Admission type", "Date of discharge from your hospital")
@@ -75,7 +75,7 @@ time_table <- getEpisodeTimeTable(ep, select_data_code)
 ```R
 cctable <- ccdata2Table(ccd, select_data_code, pseudo=TRUE, file="test")
 ```
-# New record
+# Adding new records
 ```R
 # new episode
 new_ep <- cEpisode()
