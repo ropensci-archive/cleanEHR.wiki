@@ -1,4 +1,4 @@
-## Data structure
+# Data structure
 ![Data Structure](https://docs.google.com/drawings/d/1VeTHNV7lOum0cUweJuDhB0acCozkUEgVadqvZPFCyj4/pub?w=960&amp;h=720)
 
 `ccRecord`, `ccPatient` and `ccEpisode` are S4 class which hold the data from the XML file. The XML file will be first broken down into inidvidual episodes, which will be held by `ccEpisode`. Afterward, `ccEpisode` will be allocated to its corresponding patients (`ccPatients`). Likewise, at the end, we use `ccRecord` to wrap up all the `ccPatients`.
@@ -50,7 +50,7 @@ ccd@patients[[1]]@episode_id
 [1] 20140506 20140507
 ```
 
-## Access the data
+# Access the data
 ### Item name and NHIC code conversion
 ```R
 select_data <- c("Heart rate", "PaO2/FiO2 ratio", "Sex", "Admission type", "Date of discharge from your hospital")
@@ -75,7 +75,7 @@ time_table <- getEpisodeTimeTable(ep, select_data_code)
 ```R
 cctable <- ccdata2Table(ccd, select_data_code, pseudo=TRUE, file="test")
 ```
-## New record
+# New record
 ```R
 # new episode
 new_ep <- cEpisode()
@@ -84,3 +84,5 @@ new_ep <- new_ep + simple_table
 new_record <- ccRecord()
 new_record <- new_record + new_ep
 ```
+# SOFA
+[[Examples]]
