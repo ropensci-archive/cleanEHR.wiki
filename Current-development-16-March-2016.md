@@ -1,5 +1,4 @@
-## Rearrange the XML data
-### Define data structure
+## Data structure
 ![Data Structure](https://docs.google.com/drawings/d/1VeTHNV7lOum0cUweJuDhB0acCozkUEgVadqvZPFCyj4/pub?w=960&amp;h=720)
 
 `ccRecord`, `ccPatient` and `ccEpisode` are S4 class which hold the data from the XML file. The XML file will be first broken down into inidvidual episodes, which will be held by `ccEpisode`. Afterward, `ccEpisode` will be allocated to its corresponding patients (`ccPatients`). Likewise, at the end, we use `ccRecord` to wrap up all the `ccPatients`.
@@ -23,7 +22,7 @@ Critial Care Record [ccRecord]: 2 patients.
 ```
 * It takes around 5 hours to finish `xml2Data` for ~1800 patients.
 
-### How to access the data from a `ccRecord`?
+### How to check the data from a `ccRecord`?
 ```R
 ccd <- xml2Data(xmldata, seq(5), quiet=FALSE)
 
@@ -51,6 +50,14 @@ ccd@patients[[1]]@episode_id
 [1] 20140506 20140507
 ```
 
+## Access the data
+### Item name and NHIC code conversion
+```R
+select_data <- c("Heart rate", "PaO2/FiO2 ratio", "Sex", "Admission type", "Date of discharge from your hospital")
+select_data_code <- as.vector(sapply(select_data, function(a) {getItemInfo(a)["NHIC_code"]}))
+
+select_data_code
+[1] "NIHR_HIC_ICU_0108" "NIHR_HIC_ICU_0913" "NIHR_HIC_ICU_0093"
+[4] "NIHR_HIC_ICU_0398" "NIHR_HIC_ICU_0406"
 
 
-### manipulating data
