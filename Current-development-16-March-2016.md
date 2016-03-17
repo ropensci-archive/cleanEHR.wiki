@@ -72,4 +72,7 @@ time_table <- getEpisodeTimeTable(ep, select_data_code)
 ```
 
 ### Retrieve data from a `ccRecord`
+```R
+cctable <- ccdata2Table(ccd, select_data_code, pseudo=TRUE, file="test")
+```
 
