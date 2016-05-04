@@ -16,7 +16,9 @@ extractDataList <- function(record) {
     return(el)
 }
 
-raw_data <- extractDataList(ccd)
+# extract raw data. Since raw data can be applied to any future version (hopefully), 
+# saving raw_data object on disc can avoid above operations in next update. 
+raw_data <- extractDataList(ccd) 
 
 # for later version one can use for_each_episode function alternatively
 raw_data <- for_each_episode(ccd, function(x) x@data)
