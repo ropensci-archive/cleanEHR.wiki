@@ -1,4 +1,470 @@
+
+
 * Advanced respiratory support : 1019/13876 [7.34%]
+
+
+* Basic respiratory support : 1019/13876 [7.34%]
+
+
+* Advanced Cardiovascular support : 1062/13876 [7.65%]
+
+
+* Basic Cardiovascular support : 978/13876 [7.05%]
+
+
+* Renal support : 318/13876 [2.29%]
+
+
+* Neurological support : 269/13876 [1.94%]
+
+
+* Liver support : 328/13876 [2.36%]
+
+
+* Dermatological support : 325/13876 [2.34%]
+
+
+* Gastrointestinal support : 322/13876 [2.32%]
+
+
+* GCS - total : 451/13876 [3.25%]
+
+
+* GCS - motor component : 227/13876 [1.64%]
+
+
+* GCS - eye component : 225/13876 [1.62%]
+
+
+* GCS - verbal component : 228/13876 [1.64%]
+
+
+* Sedation score (hourly) : 259/13876 [1.87%]
+
+
+* Sedation yes/no : 5084/13876 [36.64%]
+
+
+* Heart rate : 86/13876 [0.62%]
+
+
+* Heart rhythm : 941/13876 [6.78%]
+
+
+* Mean arterial blood pressure - Art BPMean arterial blood pressure : 2022/13876 [14.57%]
+
+
+* Mean arterial blood pressure - NBPMean arterial blood pressure : 2161/13876 [15.57%]
+
+
+* Systolic Arterial blood pressure - Art BPSystolic Arterial blood pressure : 2022/13876 [14.57%]
+
+
+* Systolic Arterial blood pressure - NBPSystolic Arterial blood pressure : 2060/13876 [14.85%]
+
+
+* Diastolic arterial blood pressure - Art BPDiastolic arterial blood pressure : 2023/13876 [14.58%]
+
+
+* Diastolic arterial blood pressure - NBPDiastolic arterial blood pressure : 2062/13876 [14.86%]
+
+
+* Central venous pressure : 7805/13876 [56.25%]
+
+
+* Cardiac output - LiDCO Plus : 13497/13876 [97.27%]
+
+
+* Cardiac output - LiDCO Rapid : 13777/13876 [99.29%]
+
+
+* Cardiac output - PICCO : 13517/13876 [97.41%]
+
+
+* Cardiac output - PA Catheter : 13830/13876 [99.67%]
+
+
+* Cardiac output - Doppler : 12313/13876 [88.74%]
+
+
+* Airway : 5669/13876 [40.85%]
+
+
+* Invasive or non-invasive (ventilation) : 7084/13876 [51.05%]
+
+
+* Spontaneous Respiratory Rate : 138/13876 [0.99%]
+
+
+* Total respiratory rate (monitor) : 1023/13876 [7.37%]
+
+
+* SpO2 : 98/13876 [0.71%]
+
+
+* PaO2/FiO2 ratio : 8738/13876 [62.97%]
+
+
+* Inspired fraction of oxygen : 7688/13876 [55.41%]
+
+
+* Positive End Expiratory Pressure : 7733/13876 [55.73%]
+
+
+* Mandatory Respiratory Rate : 8607/13876 [62.03%]
+
+
+* Total respiratory rate (ventilator) : 6801/13876 [49.01%]
+
+
+* Minute volume : 7718/13876 [55.62%]
+
+
+* Tidal volume : 8758/13876 [63.12%]
+
+
+* Peak airway pressure : 8049/13876 [58.01%]
+
+
+* Frequency (Hz) : 13875/13876 [99.99%]
+
+
+* Cycle Volume : 13876/13876 [100%]
+
+
+* Base flow : 13875/13876 [99.99%]
+
+
+* Airway pressure : 9581/13876 [69.05%]
+
+
+* Fluid Balance (daily) : 1341/13876 [9.66%]
+
+
+* Fluid Balance (hourly) : 1261/13876 [9.09%]
+
+
+* Urine output : 1462/13876 [10.54%]
+
+
+* Renal replacement mode : 13202/13876 [95.14%]
+
+
+* Duration of therapy (hours per day) : 12771/13876 [92.04%]
+
+
+* Total effluent per day : 13179/13876 [94.98%]
+
+
+* Dialysate : 13454/13876 [96.96%]
+
+
+* Replacement fluid during RRT : 12575/13876 [90.62%]
+
+
+* Type of anticoagulation : 12820/13876 [92.39%]
+
+
+* Position : 2914/13876 [21%]
+
+
+* Temperature - Central : 3889/13876 [28.03%]
+
+
+* Temperature - Non-central : 6426/13876 [46.31%]
+
+
+* Sodium : 559/13876 [4.03%]
+
+
+* Sodium ABG/VBG : 815/13876 [5.87%]
+
+
+* Potassium : 600/13876 [4.32%]
+
+
+* Potassium ABG/VBG : 810/13876 [5.84%]
+
+
+* Urea : 937/13876 [6.75%]
+
+
+* Creatinine : 596/13876 [4.3%]
+
+
+* Bilirubin : 1595/13876 [11.49%]
+
+
+* Glucose (laboratory) : 12966/13876 [93.44%]
+
+
+* Glucose ABG/VBG : 7336/13876 [52.87%]
+
+
+* Glucose bedside test : 5127/13876 [36.95%]
+
+
+* C reactive protein : 1475/13876 [10.63%]
+
+
+* pH - ABG / VBG : 850/13876 [6.13%]
+
+
+* HCO3 - ABG / VBG : 807/13876 [5.82%]
+
+
+* Lactate - ABG : 847/13876 [6.1%]
+
+
+* Lactate - Lab : 13788/13876 [99.37%]
+
+
+* Haemoglobin : 557/13876 [4.01%]
+
+
+* Haemoglobin ABG/VBG : 1676/13876 [12.08%]
+
+
+* White cell count : 560/13876 [4.04%]
+
+
+* Neutrophil count : 1389/13876 [10.01%]
+
+
+* Platelets : 569/13876 [4.1%]
+
+
+* Site : 13439/13876 [96.85%]
+
+
+* Organism : 13498/13876 [97.28%]
+
+
+* Sensitivity : 13875/13876 [99.99%]
+
+
+* PaO2 - ABG : 861/13876 [6.2%]
+
+
+* SaO2 - ABG : 1369/13876 [9.87%]
+
+
+* Central venous saturation : 7882/13876 [56.8%]
+
+
+* PaCO2 - ABG : 997/13876 [7.19%]
+
+
+* Amikacin : 13519/13876 [97.43%]
+
+
+* Gentamicin : 11743/13876 [84.63%]
+
+
+* Neomycin : 13875/13876 [99.99%]
+
+
+* Tobramycin : 13873/13876 [99.98%]
+
+
+* Pentamidine : 13875/13876 [99.99%]
+
+
+* Ethambutal HCL : 13851/13876 [99.82%]
+
+
+* Isoniazid : 13788/13876 [99.37%]
+
+
+* Pyrazinamide : 13845/13876 [99.78%]
+
+
+* Rifampacin : 13782/13876 [99.32%]
+
+
+* Rifater : 13871/13876 [99.96%]
+
+
+* Rifinah : 13868/13876 [99.94%]
+
+
+* Ertapenem : 13860/13876 [99.88%]
+
+
+* Meropenem : 12447/13876 [89.7%]
+
+
+* Cefotaxime : 13868/13876 [99.94%]
+
+
+* Ceftazidime : 13669/13876 [98.51%]
+
+
+* Ceftriaxone : 13454/13876 [96.96%]
+
+
+* Cefuroxime : 12191/13876 [87.86%]
+
+
+* Chloramphenicol : 13721/13876 [98.88%]
+
+
+* Fuscidic acid : 13871/13876 [99.96%]
+
+
+* Sodium Fusidate : 13873/13876 [99.98%]
+
+
+* Teicoplanin : 13082/13876 [94.28%]
+
+
+* Vancomycin : 12766/13876 [92%]
+
+
+* Clindamycin : 13584/13876 [97.9%]
+
+
+* Azithromycin : 13809/13876 [99.52%]
+
+
+* Clarithromycin : 12983/13876 [93.56%]
+
+
+* Erythromycin : 13605/13876 [98.05%]
+
+
+* Nitrofurantion : 13871/13876 [99.96%]
+
+
+* Metronidazole : 11554/13876 [83.27%]
+
+
+* Linezolid : 13658/13876 [98.43%]
+
+
+* Amoxicillin : 13667/13876 [98.49%]
+
+
+* Benzylpenicillin : 13771/13876 [99.24%]
+
+
+* Co-Amoxiclav : 10428/13876 [75.15%]
+
+
+* Flucloxacillin : 13631/13876 [98.23%]
+
+
+* Phenoxymethylpenicillin : 13780/13876 [99.31%]
+
+
+* Piperacillin/Tazobactam : 13171/13876 [94.92%]
+
+
+* Colistin : 13815/13876 [99.56%]
+
+
+* Ciprofloxacin : 13042/13876 [93.99%]
+
+
+* Levofloxacin : 13829/13876 [99.66%]
+
+
+* Moxifloxacin : 13855/13876 [99.85%]
+
+
+* Ofloxacin : 13875/13876 [99.99%]
+
+
+* Co-Trimoxazole : 13408/13876 [96.63%]
+
+
+* Trimethoprim : 13845/13876 [99.78%]
+
+
+* Demeclocycline HCL : 13873/13876 [99.98%]
+
+
+* Doxycycline : 13459/13876 [96.99%]
+
+
+* Tigecycline : 13835/13876 [99.7%]
+
+
+* Propofol : 8682/13876 [62.57%]
+
+
+* Thiopentone / Thiopental : 13867/13876 [99.94%]
+
+
+* Midazolam : 13156/13876 [94.81%]
+
+
+* Clonidine : 13159/13876 [94.83%]
+
+
+* Dexmedetomidine : 13876/13876 [100%]
+
+
+* Ketamine : 13791/13876 [99.39%]
+
+
+* Fentanyl : 8927/13876 [64.33%]
+
+
+* Morphine : 13092/13876 [94.35%]
+
+
+* Remifentanil : 13660/13876 [98.44%]
+
+
+* Levosimendan : 13573/13876 [97.82%]
+
+
+* Adrenaline : 13528/13876 [97.49%]
+
+
+* Dobutamine : 13227/13876 [95.32%]
+
+
+* Dopamine : 13813/13876 [99.55%]
+
+
+* Dopexamine : 13875/13876 [99.99%]
+
+
+* Enoximone : 13859/13876 [99.88%]
+
+
+* Milrinone : 13726/13876 [98.92%]
+
+
+* Noradrenaline : 9461/13876 [68.18%]
+
+
+* Vasopressin : 13707/13876 [98.78%]
+
+
+* Terlipressin : 13858/13876 [99.87%]
+
+
+* Esmolol : 13851/13876 [99.82%]
+
+
+* Metoprolol : 12990/13876 [93.61%]
+
+
+* Dexamethasone : 13042/13876 [93.99%]
+
+
+* Hydrocortisone : 12355/13876 [89.04%]
+
+
+* Methylprednisolone : 13614/13876 [98.11%]
+
+
+* Advanced respiratory support : 1019/13876 [7.34%]
+
+
 
 | year | Q70|H09|V47|Z89|NULL|K32|C90|Q13|D20 |
 |------|------|------|------|------|------|------|------|------|------|
