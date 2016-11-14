@@ -1,3 +1,3 @@
 Welcome to the ccdata wiki!
 
-* Data Processing Pipeline
+* [[Data Processing Pipeline]]
