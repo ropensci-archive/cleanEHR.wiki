@@ -37,6 +37,19 @@ install_github("UCL-HIC/ccdata")
 
 You may be asked to install additional build tools at this point - hit 'Yes'
 
+If you recieve an error in the form of:
+
+```{r github, eval=TRUE, echo=FALSE} 
+WARNING: Rtools is required to build R packages, but is not currently installed.
+
+Please download and install Rtools 3.4 from http://cran.r-project.org/bin/windows/Rtools/.
+Error: Could not find build tools necessary to build ccdata
+```
+
+Install R tools - anywhere is fine though within the Program Files/R directory seems cleanest.
+Hit tick-box for 'Extras to build 64 bit R: TCL/TK
+
+
 ```{r github, eval=TRUE, echo=FALSE} 
 library(ccdata)
 ```
