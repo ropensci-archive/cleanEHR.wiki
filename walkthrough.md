@@ -46,9 +46,15 @@ Please download and install Rtools 3.4 from http://cran.r-project.org/bin/window
 Error: Could not find build tools necessary to build ccdata
 ```
 
-Install R tools - anywhere is fine though within the Program Files/R directory seems cleanest.
-Hit tick-box for 'Extras to build 64 bit R: TCL/TK
+Download [Rtools](http://cran.r-project.org/bin/windows/Rtools/). If you have installed R version 3.3.x, download and run Rtools33.exe. If you have installed R version 3.2.x or lower, do not use Rtools33.exe but rather choose the most recent "frozen" version that supports the version of R you have installed.
 
+Install R tools - anywhere is fine though within the Program Files/R directory seems cleanest.
+
+During the Rtools install:
+* Hit tick-box for 'Extras to build 64 bit R: TCL/TK'
+* Check the option to edit the system PATH
+
+![](https://camo.githubusercontent.com/6fc0ce483a14c736ed4aa6da88cf8a0f972b5564/68747470733a2f2f7261772e6769746875622e636f6d2f77696b692f7374616e2d6465762f727374616e2f656469747061746872746f6f6c732e706e67)
 
 ```{r github, eval=TRUE, echo=FALSE} 
 library(ccdata)
