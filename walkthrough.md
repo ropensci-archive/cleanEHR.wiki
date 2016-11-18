@@ -71,13 +71,21 @@ Execute `Sys.getenv("PATH")` as the following to see if Rtools is included in sy
 
 Once R tools installed select the following Packages from the `packges` tab on the bottom-right window:
 * devtools
+* yaml
 * compiler
-* tools
 * datasets
+* tcltk
+* tools
 * utils
+
 Ensure these all load correctly
 
 Then:
+
+```{r github, eval=TRUE, echo=FALSE} 
+install_github("UCL-HIC/ccdata")
+```
+
 
 ```{r github, eval=TRUE, echo=FALSE} 
 library(ccdata)
