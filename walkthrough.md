@@ -3,6 +3,14 @@ title: "ccdata Walk through"
 output: html_document
 ---
 
+##Initial set up
+
+Install the latest [R version](https://cran.rstudio.com/)
+
+Install [RStudio](https://www.rstudio.com/products/rstudio/download/)
+
+
+
 ## Installing the `ccdata` package
 
 The latest version of the `ccdata` package will always be hosted on [github](https://github.com/UCL-HIC/ccdata).
