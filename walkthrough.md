@@ -68,13 +68,14 @@ ccd <- readRDS("/Users/steve/projects/ac-CCHIC/data/delta_num.RDS")     # the ra
 dt <- create.cctable(ccd, freq=24, conf="walkthrough.yaml")   # make a 'wide' table
 ```
 
+## Cleaning `ccdata`
 
+## Imputing missing data
 
+## Programming utilities
 
+`relabel_cols()` etc.
 
-
-
-To load the data
 
 
 
