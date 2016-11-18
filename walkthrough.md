@@ -69,9 +69,12 @@ Execute `Sys.getenv("PATH")` as the following to see if Rtools is included in sy
 
 ##Installing `ccdata`
 
-Once R tools installed select the following Packages from the `packges` tab on the bottom-right window:
+Once R tools is installed hit the `Install` option under the `Packages` tab on the bottom-right window. Then type 'chron' into the Packages option - ensuring that you're installing from Repository (CRAN, CRANextra).
+
+Once this has loaded select the following Packages from the `packges` tab on the bottom-right window:
 * devtools
 * yaml
+* chron
 * compiler
 * datasets
 * tcltk
@@ -86,6 +89,7 @@ Then:
 install_github("UCL-HIC/ccdata")
 ```
 
+Finally!
 
 ```{r github, eval=TRUE, echo=FALSE} 
 library(ccdata)
