@@ -29,17 +29,15 @@ Wait for the installation to be complete, then:
 library(devtools)
 ```
 
-Once devtools is installed and made available, you can then pull the latest version of `ccdata` onto your machine.
+Once devtools is installed and made available, you can then pull the latest version of `ccdata` onto your machine:
 
 ```{r github, eval=TRUE, echo=FALSE} 
 install_github("UCL-HIC/ccdata")
-library(ccdata)
 ```
 
 You may be asked to install additional build tools at this point - hit 'Yes'
 
 ```{r github, eval=TRUE, echo=FALSE} 
-install_github("UCL-HIC/ccdata")
 library(ccdata)
 ```
 
