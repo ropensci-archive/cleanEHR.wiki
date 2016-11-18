@@ -21,10 +21,22 @@ Within R Studio (main left-hand window) enter the following:
 
 ```{r devtools, eval=FALSE}
 install.packages("devtools")
+```
+
+Wait for the installation to be complete, then:
+
+```{r devtools, eval=FALSE}
 library(devtools)
 ```
 
 Once devtools is installed and made available, you can then pull the latest version of `ccdata` onto your machine.
+
+```{r github, eval=TRUE, echo=FALSE} 
+install_github("UCL-HIC/ccdata")
+library(ccdata)
+```
+
+You may be asked to install additional build tools at this point - hit 'Yes'
 
 ```{r github, eval=TRUE, echo=FALSE} 
 install_github("UCL-HIC/ccdata")
