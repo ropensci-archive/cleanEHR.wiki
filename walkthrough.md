@@ -56,6 +56,29 @@ During the Rtools install:
 
 ![](https://camo.githubusercontent.com/6fc0ce483a14c736ed4aa6da88cf8a0f972b5564/68747470733a2f2f7261772e6769746875622e636f6d2f77696b692f7374616e2d6465762f727374616e2f656469747061746872746f6f6c732e706e67)
 
+##Check if Rtools can be used in R
+
+Close the current R session
+
+Open a new R session
+
+Execute `Sys.getenv("PATH")` as the following to see if Rtools is included in system PATH:
+* In the following output you should see c:\\Rtools\\bin and c:\\Rtools\\gcc-4.x-y\\bin or the equivalent depending on your installation destination.
+* If these two do not appear ensure you followed the above instructions
+* The simplest option if there has been a mistake or error is to uninstall then re-install Rtools
+
+##Installing `ccdata`
+
+Once R tools installed select the following Packages from the `packges` tab on the bottom-right window:
+* devtools
+* compiler
+* tools
+* datasets
+* utils
+Ensure these all load correctly
+
+Then:
+
 ```{r github, eval=TRUE, echo=FALSE} 
 library(ccdata)
 ```
