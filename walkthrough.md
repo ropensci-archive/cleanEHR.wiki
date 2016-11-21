@@ -3,21 +3,95 @@ title: "ccdata Walk through"
 output: html_document
 ---
 
+##Initial set up
+
+Install the latest [R version](https://cran.rstudio.com/)
+
+Install [RStudio](https://www.rstudio.com/products/rstudio/download/)
+
+
+
 ## Installing the `ccdata` package
 
 The latest version of the `ccdata` package will always be hosted on [github](https://github.com/UCL-HIC/ccdata).
 
 To install from github you will the [devtools](https://cran.r-project.org/web/packages/devtools/index.html) package.
 
+Within R Studio (main left-hand window) enter the following:
+
 ```{r devtools, eval=FALSE}
 install.packages("devtools")
+```
+
+Wait for the installation to be complete, then:
+
+```{r devtools, eval=FALSE}
 library(devtools)
 ```
 
-Once devtools is installed and made available, you can then pull the latest version of `ccdata` onto your machine.
+Once devtools is installed and made available, you can then pull the latest version of `ccdata` onto your machine:
 
 ```{r github, eval=TRUE, echo=FALSE} 
 install_github("UCL-HIC/ccdata")
+```
+
+You may be asked to install additional build tools at this point - hit 'Yes'
+
+_If you recieve an error in the form of_:
+
+```{r github, eval=TRUE, echo=FALSE} 
+WARNING: Rtools is required to build R packages, but is not currently installed.
+
+Please download and install Rtools 3.4 from http://cran.r-project.org/bin/windows/Rtools/.
+Error: Could not find build tools necessary to build ccdata
+```
+
+Download [Rtools](http://cran.r-project.org/bin/windows/Rtools/). If you have installed R version 3.3.x, download and run Rtools33.exe. If you have installed R version 3.2.x or lower, do not use Rtools33.exe but rather choose the most recent "frozen" version that supports the version of R you have installed.
+
+Install R tools - anywhere is fine though within the Program Files/R directory seems cleanest.
+
+During the Rtools install:
+* Hit tick-box for 'Extras to build 64 bit R: TCL/TK' (assuming you're running 64bit, otherwise 32bit).
+* Check the option to edit the system PATH
+
+![](https://camo.githubusercontent.com/6fc0ce483a14c736ed4aa6da88cf8a0f972b5564/68747470733a2f2f7261772e6769746875622e636f6d2f77696b692f7374616e2d6465762f727374616e2f656469747061746872746f6f6c732e706e67)
+
+##Check if Rtools can be used in R
+
+Close the current R session
+
+Open a new R session
+
+Execute `Sys.getenv("PATH")` to see if Rtools is included in system PATH:
+* In the following output you should see `c:\\Rtools\\bin` and `c:\\Rtools\\gcc-4.x-y\\bin` or the equivalent depending on your installation destination.
+* If these two do not appear ensure you followed the above instructions
+* The simplest option if there has been a mistake or error is to uninstall then re-install Rtools
+
+##Installing `ccdata`
+
+Once R tools is installed hit the `Install` option under the `Packages` tab on the bottom-right window. Then type 'chron' into the Packages text space - ensuring that you're installing from Repository (CRAN, CRANextra).
+
+Once this has loaded select the following Packages from the `packges` tab on the bottom-right window:
+* devtools
+* yaml
+* chron
+* compiler
+* datasets
+* tcltk
+* tools
+* utils
+
+Ensure these all load correctly
+
+Then enter:
+
+```{r github, eval=TRUE, echo=FALSE} 
+install_github("UCL-HIC/ccdata")
+```
+
+Finally, load the `ccdata` data
+
+```{r github, eval=TRUE, echo=FALSE} 
 library(ccdata)
 ```
 
