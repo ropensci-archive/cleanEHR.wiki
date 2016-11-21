@@ -1,1 +1,0 @@
-[SOFA score python code](https://github.com/UCL-HIC/borrowed-code/blob/master/spotlight-study-spec/dictionary_fields.yml#L4506)
