@@ -50,32 +50,3 @@
 
 ![](assets/CCHIC-summary/CCHIC-summary.013.png)
 
----
-
-![](assets/CCHIC-summary/CCHIC-summary.014.png)
-
----
-
-![](assets/CCHIC-summary/CCHIC-summary.015.png)
-
----
-
-![](assets/CCHIC-summary/CCHIC-summary.016.png)
-
----
-
-![](assets/CCHIC-summary/CCHIC-summary.017.png)
-
----
-
-![](assets/CCHIC-summary/CCHIC-summary.018.png)
-
----
-
-![](assets/CCHIC-summary/CCHIC-summary.019.png)
-
----
-
-![](assets/CCHIC-summary/CCHIC-summary.020.png)
-
----
