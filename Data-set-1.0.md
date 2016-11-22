@@ -1,4 +1,8 @@
-The data set specification is summarised in the fairly enormous table below.
+The data set specification is summarised in the fairly enormous table at the bottom of this page.
+
+For an overview of the structure of the data, have a look (squint?) at this!
+
+![](assets/cchic-data-schematic.png)
 
 You can also download the same data as a [CSV file](data/N_DataItems.csv) or [Excel file](data/N_DataItems.xlsx).
 
