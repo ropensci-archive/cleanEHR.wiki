@@ -1,1 +1,1 @@
-![](assets/cchic-icon-144x144.png)
+![](assets/cchic-icon-72x72.png)
