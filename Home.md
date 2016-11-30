@@ -16,7 +16,7 @@ A quick slide show that summarises this approach is available here.
 
 ---
 
-
 * [[Data set 1.0]]
 * [[Data Processing Pipeline]]
 * [Walkthrough](walkthrough)
+* [Analysis template](analysis-template)
