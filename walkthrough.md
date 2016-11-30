@@ -3,15 +3,64 @@ title: "ccdata Walk through"
 output: html_document
 ---
 
-##Initial set up
+## Initial set up
 
-Install the latest [R version](https://cran.rstudio.com/)
+### Install R and R studio
 
-Install [RStudio](https://www.rstudio.com/products/rstudio/download/)
+**R** which is a highly respected, free statistics package used by academics around the world. We recommend additionally installing _RStudio_ --- a _friendly_ interface to R.
+
+1. Download and install R from [here](https://cran.rstudio.com)
+
+2. Download and install RStudio. This is a nice shiny interface for R, and the easiest way to use it. Download it [here](https://www.rstudio.com/products/rstudio/download/). There should be an 'installer' for your operating system.
+
+<div id="r">
+
+  <!-- <h3>R</h3> -->
+
+<!--   <p>
+    <a href="http://www.r-project.org">R</a> is a programming language
+    that is especially powerful for data exploration, visualization, and
+    statistical analysis. To interact with R, we use
+    <a href="http://www.rstudio.com/">RStudio</a>.
+  </p>
+ -->
+
+ <p>Operating specific instructions and links are detailed below</p>
+    <div class="col-md-4">
+      <h4 id="r-windows">Windows</h4>
+      <p>
+  Install R by downloading and running
+  <a href="http://cran.r-project.org/bin/windows/base/release.htm">this .exe file</a>
+  from <a href="http://cran.r-project.org/index.html">CRAN</a>.
+  Also, please install the
+  <a href="http://www.rstudio.com/ide/download/desktop">RStudio IDE</a>.
+      </p>
+    </div>
+    <div class="col-md-4">
+      <h4 id="r-macosx">Mac OS X</h4>
+      <p>
+  Install R by downloading and running
+  <a href="http://cran.r-project.org/bin/macosx/R-latest.pkg">this .pkg file</a>
+  from <a href="http://cran.r-project.org/index.html">CRAN</a>.
+  Also, please install the
+  <a href="http://www.rstudio.com/ide/download/desktop">RStudio IDE</a>.
+      </p>
+    </div>
+    <div class="col-md-4">
+      <h4 id="r-linux">Linux</h4>
+      <p>
+  You can download the binary files for your distribution
+  from <a href="http://cran.r-project.org/index.html">CRAN</a>. Or
+  you can use your package manager (e.g. for Debian/Ubuntu
+  run <code>sudo apt-get install r-base</code> and for Fedora run
+        <code>sudo yum install R</code>).  Also, please install the
+  <a href="http://www.rstudio.com/ide/download/desktop">RStudio IDE</a>.
+      </p>
+    </div>
+</div>
 
 
-
-## Installing the `ccdata` package
+### Installing the `ccdata` package
 
 The latest version of the `ccdata` package will always be hosted on [github](https://github.com/UCL-HIC/ccdata).
 
