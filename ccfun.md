@@ -26,8 +26,6 @@ This repository contains utilities for working with data. There are a mixture of
 * `gen_sofa_l`:
 
 
-
-
 ---
 
 [Previous](using-ccdata.md)

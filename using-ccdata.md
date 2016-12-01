@@ -1,3 +1,11 @@
+# Contents
+
+1. [Installing ccdata](installing-ccdata)
+2. [Using ccdata](using-ccdata)
+3. [Additional functions in `ccfun`](ccfun)
+
+---
+
 ## Working with the `ccd` object
 
 Data from the HIC project is shared in XML format from each site, and then re-assembled into an RData file which contains a single object that we normally call `ccd`. You will be provided with a copy of this data, or be using the raw data on the UCL IDHS.
@@ -50,7 +58,6 @@ dt <- create.cctable(ccd, freq=24, conf="walkthrough.yaml")   # make a 'wide' ta
 ## Imputing missing data
 
 
+---
 
-
-
-
+[Previous](installing-ccdata) --- [Next](using-ccdata.md)
