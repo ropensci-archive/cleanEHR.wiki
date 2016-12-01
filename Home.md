@@ -12,11 +12,13 @@ The security put in place to ensure the safety of this resource inevitably creat
 - an anonymised development data set 
 - a virtual machine for simulating work within the safe haven
 
-A quick slide show that summarises this approach is available here.
+A quick [slide show](cchic-reserch-ready) that summarises this approach.
 
 ---
 
-* [[Data set 1.0]]
-* [[Data Processing Pipeline]]
-* [Walkthrough](walkthrough)
+* [Data Processing Pipeline](cchic-reserch-ready)
+* [Installing ccdata](installing-ccdata)
+* [Using ccdata](using-ccdata)
+* [Utilities from ccfun](ccdata)
 * [Analysis template](analysis-template)
+* [[Data set 1.0]]
