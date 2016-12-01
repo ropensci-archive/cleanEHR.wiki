@@ -1,0 +1,56 @@
+## Working with the `ccd` object
+
+Data from the HIC project is shared in XML format from each site, and then re-assembled into an RData file which contains a single object that we normally call `ccd`. You will be provided with a copy of this data, or be using the raw data on the UCL IDHS.
+
+The `ccd` object contains the raw data with no processing. It is up to you how you want to represent these data. The typical steps involve deciding what fields you want, and with frequency resolution you want to represent the information. The command you will issue will look somehing like this.
+
+```{r eval=FALSE, echo=TRUE} 
+ccd <- load("/Users/steve/projects/ac-CCHIC/data/anon.RData")
+```
+
+```{r eval=FALSE, echo=TRUE} 
+dt <- create.cctable(ccd, freq=1, conf=NULL)
+```
+
+This uses the raw data (`ccd`) to fill in an empty table with one row per patient per time point with the fields you specify in the configuration file called `analysis.dict` here. 
+
+
+### Choose your fields
+
+If the `conf` argument is empty (no configuration provided), then the function returns _everything_ from the raw data. However, in most situations, you will want a subset of fields. You provide a list of these fields in a [`YAML`](http://yaml.org/start.html) configuration file.
+
+    NIHR_HIC_ICU_0108:
+    NIHR_HIC_ICU_0122:
+
+Fields `NIHR_HIC_ICU_0108` and `NIHR_HIC_ICU_0122` are for heart rate, and the lactate from an arterial blood gas respectively.
+
+Create an empty file, list the fields you want with a colon `:` after each (the colon indicates that these are 'nodes') in the file. Save the file (ideally with a `.yaml` extension), and then give the path to the file to `create.cctable` function.
+
+You can find a full list of fields on the [ccdata wiki](https://github.com/UCL-HIC/ccdata/wiki/Data-set-1.0). For now the fields, must be specified with their NIHR HIC reference number.
+
+### Choose your time cadence
+
+The other argument is for the time cadence of the table you are building. Different fields will have information recorded at different times. In most cases, a 'wide table' with one row per episode per time point and columns for all the fields of interest. is desired.
+
+You need to specify the 'time points', and you do this with the `freq` argument given in hours (e.g. 1,24,0.5,...)
+
+If `freq=1`, then you will create an empty row for every hour between admission and discharge. Where raw data is available for that hour, then it will be filled in. Where no data is available, a 'missing' value will remain.  You can additionally choose to impute missing values is you wish (see later).
+
+
+So putting this all together, and assuming you have a file called `walkthrough.yaml` that looks like the YAML code snippet above.
+
+```{r eval=TRUE, echo=TRUE} 
+library(ccdata)
+ccd <- readRDS("/Users/steve/projects/ac-CCHIC/data/delta_num.RDS")     # the raw data
+dt <- create.cctable(ccd, freq=24, conf="walkthrough.yaml")   # make a 'wide' table
+```
+
+## Cleaning `ccdata`
+
+## Imputing missing data
+
+
+
+
+
+
