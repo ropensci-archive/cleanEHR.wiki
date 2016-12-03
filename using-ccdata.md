@@ -13,7 +13,7 @@ Data from the HIC project is shared in XML format from each site, and then re-as
 The `ccd` object contains the raw data with no processing. It is up to you how you want to represent these data. The typical steps involve deciding what fields you want, and with frequency resolution you want to represent the information. The command you will issue will look somehing like this.
 
 ```{r eval=FALSE, echo=TRUE} 
-ccd <- load("/Users/steve/projects/ac-CCHIC/data/anon.RData")
+load("/Users/steve/projects/ac-CCHIC/data/anon.RData")
 ```
 
 ```{r eval=FALSE, echo=TRUE} 
