@@ -117,7 +117,7 @@ Check if Rtools can be used in R:
 Installing `ccdata`
 
 Once R tools is installed hit the `Install` option under the `Packages` tab on the bottom-right window. Then type 'chron' into the Packages text space - ensuring that you're installing from Repository (CRAN, CRANextra).
-Also add 'yaml' and 'gtable' if these are not already installed.
+Also add 'yaml', 'scales' and 'gtable' if these are not already installed.
 
 Once this has loaded select the following Packages from the `packages` tab on the bottom-right window:
 
@@ -129,7 +129,8 @@ Once this has loaded select the following Packages from the `packages` tab on th
 * tcltk
 * tools
 * utils
-* gtools
+* gtable
+* scales
 
 Alternatively, copy-paste the following into the R console. 
 
