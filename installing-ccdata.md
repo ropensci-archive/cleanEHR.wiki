@@ -67,7 +67,7 @@ The latest version of the `ccdata` package will always be hosted on [github](htt
 
 ## Installing from Github
 
-You will need the [devtools](https://cran.r-project.org/web/packages/devtools/index.html) package.
+You will need the [devtools](https://cran.r-project.org/web/packages/devtools/index.html) package: https://www.rstudio.com/products/rpackages/devtools/.
 
 Within R Studio (main left-hand window) enter the following:
 
