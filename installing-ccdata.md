@@ -82,7 +82,7 @@ Once `devtools` is installed and made available, you can then pull the latest ve
 install_github("UCL-HIC/ccdata")
 ```
 
-### Issues on Windows 
+### Potential Issues
 
 You may be asked to install additional build tools at this point - hit 'Yes'
 
@@ -96,6 +96,9 @@ Error: Could not find build tools necessary to build ccdata
 ```
 
 Download [Rtools](http://cran.r-project.org/bin/windows/Rtools/). If you have installed R version 3.3.x, download and run Rtools33.exe. If you have installed R version 3.2.x or lower, do not use Rtools33.exe but rather choose the most recent "frozen" version that supports the version of R you have installed.
+
+On Mac, install the Xcode command line tools.
+On Linux, install the R development package, usually called r-devel or r-base-dev.
 
 Install R tools - anywhere is fine though within the Program Files/R directory seems cleanest.
 
