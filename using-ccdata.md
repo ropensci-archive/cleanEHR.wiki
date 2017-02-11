@@ -16,16 +16,19 @@ The `ccd` object contains the raw data with no processing. It is up to you how y
 load("/Users/steve/projects/ac-CCHIC/data/anon.RData")
 ```
 
+This loads the raw data (`ccd`) - you will see this appear as a 'Value' in the Environment window at the top right of RStudio.
+
+### Choose your fields
+
+We now want to fill in an empty table with one row per patient per time point.
+
 ```{r eval=FALSE, echo=TRUE} 
 dt <- create.cctable(ccd, freq=1, conf=NULL)
 ```
 
-This uses the raw data (`ccd`) to fill in an empty table with one row per patient per time point with the fields you specify in the configuration file called `analysis.dict` here. 
+If the `conf` argument is empty (no configuration provided), then the function returns _everything_ from the raw data. We are unlikely to want all the data entries in any given analysis and such a large data table will make for slow processing. Hence we specify the fields we are interested in using a list in a separate .yaml file.
 
-
-### Choose your fields
-
-If the `conf` argument is empty (no configuration provided), then the function returns _everything_ from the raw data. However, in most situations, you will want a subset of fields. You provide a list of these fields in a [`YAML`](http://yaml.org/start.html) configuration file.
+You provide a list of these fields in a [`YAML`](http://yaml.org/start.html) configuration file.
 
     NIHR_HIC_ICU_0108:
     NIHR_HIC_ICU_0122:
