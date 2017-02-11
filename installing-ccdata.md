@@ -148,6 +148,8 @@ Then enter:
 install_github("UCL-HIC/ccdata")
 ```
 
+It is possible other Packages will be required for ccdata to install properly; if you recieve an error message the required Package will be highlighted in the error code. Simple install this Package using the method above, reload the required Packages and proceed with the ccdata installation.
+
 Finally, load the `ccdata` data
 
 ```{r} 
