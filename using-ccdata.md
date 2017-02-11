@@ -51,7 +51,7 @@ So putting this all together, and assuming you have a file called `walkthrough.y
 
 ```{r eval=TRUE, echo=TRUE} 
 library(ccdata)
-load("/Users/steve/projects/ac-CCHIC/data/anon.RData")        # the raw data in your harddrive
+load("/Users/steve/projects/ac-CCHIC/data/anon.RData")        # the raw data
 dt <- create.cctable(ccd, freq=24, conf="walkthrough.yaml")   # make a 'wide' table
 ```
 
