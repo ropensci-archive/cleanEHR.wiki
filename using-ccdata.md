@@ -41,18 +41,17 @@ You can find a full list of fields on the [ccdata wiki](https://github.com/UCL-H
 
 ### Choose your time cadence
 
-The other argument is for the time cadence of the table you are building. Different fields will have information recorded at different times. In most cases, a 'wide table' with one row per episode per time point and columns for all the fields of interest. is desired.
+The other argument in the `create.cctable()` function above is for the time cadence of the table you are building. Different fields will have information recorded at different times. In most cases, a 'wide table' with one row per episode per time point and columns for all the fields of interest is desired.
 
-You need to specify the 'time points', and you do this with the `freq` argument given in hours (e.g. 1,24,0.5,...)
+You need to specify the 'time points', and you do this with the `freq` argument given in hours (e.g. 1,24,0.5,...).
 
-If `freq=1`, then you will create an empty row for every hour between admission and discharge. Where raw data is available for that hour, then it will be filled in. Where no data is available, a 'missing' value will remain.  You can additionally choose to impute missing values is you wish (see later).
-
+If `freq=1`, then you will create an empty row for every hour between admission and discharge. Where raw data is available for that hour, then it will be filled in. Where no data is available, a 'missing' value will remain. You can additionally choose to impute missing values if you wish (see later).
 
 So putting this all together, and assuming you have a file called `walkthrough.yaml` that looks like the YAML code snippet above.
 
 ```{r eval=TRUE, echo=TRUE} 
 library(ccdata)
-ccd <- readRDS("/Users/steve/projects/ac-CCHIC/data/delta_num.RDS")     # the raw data
+load("/Users/steve/projects/ac-CCHIC/data/anon.RData")        # the raw data in your harddrive
 dt <- create.cctable(ccd, freq=24, conf="walkthrough.yaml")   # make a 'wide' table
 ```
 
