@@ -26,7 +26,7 @@ We now want to fill in an empty table with one row per patient per time point.
 dt <- create.cctable(ccd, freq=1, conf=NULL)
 ```
 
-To find out more about the `cctable()` [function](https://github.com/CC-HIC/cleanEHR/tree/29e457782914eef3a89abd82a9391bd4f20a7bb4/R).
+To find out more about the `cctable()` [function](https://github.com/CC-HIC/cleanEHR/tree/29e457782914eef3a89abd82a9391bd4f20a7bb4/R) that is part of the cleanEHR Package.
 
 If the `conf` argument is empty (no configuration provided), then the function returns _everything_ from the raw data. We are unlikely to want all the data entries in any given analysis and such a large data table will make for slow processing. Hence we specify the fields we are interested in using a list in a separate .yaml file.
 
