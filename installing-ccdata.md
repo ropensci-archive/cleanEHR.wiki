@@ -86,4 +86,4 @@ Within R Studio hit the Install option with the Packages tab and type `cleanEHR`
 
 ---
 
-[Next](using-cleanEHR)
+[Next](using-ccdata)
