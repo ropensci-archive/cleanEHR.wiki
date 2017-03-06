@@ -77,6 +77,7 @@ Once `devtools` is installed and made available, you will then need to install `
 
 ```{r} 
 install.packages("cleanEHR")
+library(cleanEHR)               # loads cleanEHR
 ```
 
 ## Installing from CRAN
