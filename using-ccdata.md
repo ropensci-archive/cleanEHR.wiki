@@ -24,6 +24,36 @@ load("/Users/steve/Documents/R/win-library/3.3/cleanEHR/doc/sample_ccd.Rdata")
 
 This loads the raw data (`ccd`) - you will see this appear as a 'Value' in the Environment window at the top right of RStudio.
 
+### The `ccd` structure
+
+#Data overview
+
+You can have a quick overview of the data by checking infotb. In the sample dataset, patient identifiers and sensitive variables such as NHS number and admission time have been removed or altered.
+
+```{r eval=FALSE, echo=TRUE} 
+print(head(ccd@infotb))
+```
+
+```{r eval=FALSE, echo=TRUE} 
+##        site_id episode_id nhs_number pas_number         t_admission
+## 1: pseudo_site          1         NA         NA 1970-01-01 01:00:00
+## 2: pseudo_site          2         NA         NA 1970-01-01 01:00:00
+## 3: pseudo_site          3         NA         NA 1970-01-01 01:00:00
+## 4: pseudo_site          4         NA         NA 1970-01-01 01:00:00
+## 5: pseudo_site          5         NA         NA 1970-01-01 01:00:00
+## 6: pseudo_site          6         NA         NA 1970-01-01 01:00:00
+##    t_discharge parse_file parse_time pid index
+## 1:        <NA>         NA       <NA>   1     1
+## 2:        <NA>         NA       <NA>   2     2
+## 3:        <NA>         NA       <NA>   3     3
+## 4:        <NA>         NA       <NA>   4     4
+## 5:        <NA>         NA       <NA>   5     5
+## 6:        <NA>         NA       <NA>   6     6
+```
+
+
+
+
 ### Choose your fields
 
 We now want to fill in an empty table with one row per patient per time point.
