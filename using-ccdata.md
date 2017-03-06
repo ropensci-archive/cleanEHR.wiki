@@ -14,10 +14,12 @@ If you have some experience with R then feel free to carry on through the introd
 
 Data from the HIC project is shared in XML format from each site, and then re-assembled into an RData file which contains a single object that we normally call `ccd`. You will be provided with a copy of this data, or be using the raw data on the UCL IDHS.
 
-The `ccd` object contains the raw data with no processing. It is up to you how you want to represent these data. The typical steps involve deciding what fields you want, and with frequency resolution you want to represent the information. The command you will issue will look somehing like this - you will need to alter the load command entry to identify your Rdata file.
+The `ccd` object contains the raw data with no processing. It is up to you how you want to represent these data. The typical steps involve deciding what fields you want, and with frequency resolution you want to represent the information. 
+
+To start with we will work on the small anonymised data included with the cleanEHR package. The command you will issue will look something like this - you will need to alter the load command entry to identify your Rdata file.
 
 ```{r eval=FALSE, echo=TRUE} 
-load("/Users/steve/projects/ac-CCHIC/data/anon.RData")
+load("/Users/steve/Documents/R/win-library/3.3/cleanEHR/doc/sample_ccd.Rdata")
 ```
 
 This loads the raw data (`ccd`) - you will see this appear as a 'Value' in the Environment window at the top right of RStudio.
