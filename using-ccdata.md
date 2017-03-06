@@ -10,7 +10,7 @@
 
 If you have some experience with R then feel free to carry on through the introductory tutorial. However if you are new to programming or R then we would recommend you spend a little time looking at the basics of R programming with some of the online tutorials such as [DataCamp](https://www.datacamp.com/) or the [R Studio](https://www.rstudio.com/online-learning/) resources.
 
-## Working with the `ccd` object
+# Working with the `ccd` object
 
 Data from the HIC project is shared in XML format from each site, and then re-assembled into an RData file which contains a single object that we normally call `ccd`. You will be provided with a copy of this data, or be using the raw data on the UCL IDHS.
 
@@ -24,9 +24,9 @@ load("/Users/steve/Documents/R/win-library/3.3/cleanEHR/doc/sample_ccd.Rdata")
 
 This loads the raw data (`ccd`) - you will see this appear as a 'Value' in the Environment window at the top right of RStudio.
 
-### The `ccd` structure
+## The `ccd` structure
 
-#Data overview
+### Data overview
 
 You can have a quick overview of the data by checking infotb. In the sample dataset, patient identifiers and sensitive variables such as NHS number and admission time have been removed or altered.
 
@@ -53,7 +53,7 @@ print(head(ccd@infotb))
 
 The basic entry of the data is an admission episode which indicates an admission to a participating site. Using `episode_id` and `site_id` you can locate a unique admission entry. `pid` is a unique patient identifier.
 
-# Quickly check how many episodes are there in the dataset
+### Quickly check how many episodes are there in the dataset
 
 ```{r eval=FALSE, echo=TRUE} 
 ccd@nepisodes
@@ -63,11 +63,11 @@ ccd@nepisodes
 [1] 30
 ```
 
-# Scope of the dataset
+## Scope of the dataset
 
 There are 263 fields which cover patient demographics, physiology and laboratory results as well as medication information. Each field has 2 labels, an NHIC code (i.e. NIHR_HIC_ICU_0108) and short name (h_rate). There is a function `lookup.items()` to look up the fields you need. The `lookup.items()` function is case insensitive and allows fuzzy search.
 
-# Searching for heart rate
+### Searching for heart rate
 
 ```{r eval=FALSE, echo=TRUE} 
 lookup.items('heart') # fuzzy search
@@ -83,9 +83,13 @@ lookup.items('heart') # fuzzy search
 +-------------------+--------------+--------------+--------+-------------+
 ```
 
-A full list of included data fields can be found 
+A list of included data fields can be found [here](https://github.com/CC-HIC/analysis-template/blob/master/data-raw/item_ref.yaml).
 
-### Choose your fields
+### Inspect individual episode
+
+episode.graph(ccd, 7, c("h_rate",  "bilirubin", "fluid_balance_d"))
+
+# Choosing your fields
 
 We now want to fill in an empty table with one row per patient per time point.
 
