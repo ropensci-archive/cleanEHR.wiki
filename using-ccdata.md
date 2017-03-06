@@ -51,7 +51,30 @@ print(head(ccd@infotb))
 ## 6:        <NA>         NA       <NA>   6     6
 ```
 
+The basic entry of the data is an admission episode which indicates an admission to a participating site. Using `episode_id` and `site_id` can locate a unique admission entry. `pid` is a unique patient identifier.
 
+# quickly check how many episodes are there in the dataset.
+
+```{r eval=FALSE, echo=TRUE} 
+ccd@nepisodes
+```
+
+```{r eval=FALSE, echo=TRUE} 
+[1] 30
+```
+
+There are 263 fields which covers patient demographics, physiology, laboratory, and medication information. Each field has 2 labels, NHIC code and short name. There is a function lookup.items() to look up the fields you need. lookup.items() function is case insensitive and allows fuzzy search.
+
+# searching for heart rate
+lookup.items('heart') # fuzzy search
+
++-------------------+--------------+--------------+--------+-------------+
+|     NHIC.Code     |  Short.Name  |  Long.Name   |  Unit  |  Data.type  |
++===================+==============+==============+========+=============+
+| NIHR_HIC_ICU_0108 |    h_rate    |  Heart rate  |  bpm   |   numeric   |
++-------------------+--------------+--------------+--------+-------------+
+| NIHR_HIC_ICU_0109 |   h_rhythm   | Heart rhythm |  N/A   |    list     |
++-------------------+--------------+--------------+--------+-------------+
 
 
 ### Choose your fields
