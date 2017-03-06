@@ -63,10 +63,6 @@
 
 # Installing the `ccdata` package
 
-The latest version of the `ccdata` package will always be hosted on [github](https://github.com/UCL-HIC/ccdata). We will also submit a version to [CRAN](https://cran.r-project.org) in due course.
-
-## Installing from Github
-
 You will need the [devtools](https://cran.r-project.org/web/packages/devtools/index.html) package: https://www.rstudio.com/products/rpackages/devtools/.
 
 Within R Studio (main left-hand window) enter the following:
@@ -77,10 +73,6 @@ library(devtools)               # loads devtools
 ```
 
 Once `devtools` is installed and made available, you can then pull the latest version of `ccdata` onto your machine:
-
-```{r github, eval=TRUE, echo=FALSE} 
-install_github("UCL-HIC/ccdata")
-```
 
 ### Potential Issues
 
