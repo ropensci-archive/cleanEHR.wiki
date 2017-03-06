@@ -51,9 +51,9 @@ print(head(ccd@infotb))
 ## 6:        <NA>         NA       <NA>   6     6
 ```
 
-The basic entry of the data is an admission episode which indicates an admission to a participating site. Using `episode_id` and `site_id` can locate a unique admission entry. `pid` is a unique patient identifier.
+The basic entry of the data is an admission episode which indicates an admission to a participating site. Using `episode_id` and `site_id` you can locate a unique admission entry. `pid` is a unique patient identifier.
 
-# quickly check how many episodes are there in the dataset.
+# Quickly check how many episodes are there in the dataset
 
 ```{r eval=FALSE, echo=TRUE} 
 ccd@nepisodes
@@ -63,11 +63,17 @@ ccd@nepisodes
 [1] 30
 ```
 
-There are 263 fields which covers patient demographics, physiology, laboratory, and medication information. Each field has 2 labels, NHIC code and short name. There is a function lookup.items() to look up the fields you need. lookup.items() function is case insensitive and allows fuzzy search.
+# Scope of the dataset
 
-# searching for heart rate
+There are 263 fields which cover patient demographics, physiology and laboratory results as well as medication information. Each field has 2 labels, an NHIC code (i.e. NIHR_HIC_ICU_0108) and short name (h_rate). There is a function `lookup.items()` to look up the fields you need. The `lookup.items()` function is case insensitive and allows fuzzy search.
+
+# Searching for heart rate
+
+```{r eval=FALSE, echo=TRUE} 
 lookup.items('heart') # fuzzy search
+```
 
+```{r eval=FALSE, echo=TRUE} 
 +-------------------+--------------+--------------+--------+-------------+
 |     NHIC.Code     |  Short.Name  |  Long.Name   |  Unit  |  Data.type  |
 +===================+==============+==============+========+=============+
@@ -75,7 +81,9 @@ lookup.items('heart') # fuzzy search
 +-------------------+--------------+--------------+--------+-------------+
 | NIHR_HIC_ICU_0109 |   h_rhythm   | Heart rhythm |  N/A   |    list     |
 +-------------------+--------------+--------------+--------+-------------+
+```
 
+A full list of included data fields can be found 
 
 ### Choose your fields
 
