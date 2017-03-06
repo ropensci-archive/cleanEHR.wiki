@@ -6,6 +6,10 @@
 
 ---
 
+## Before you start
+
+If you have some experience with R then feel free to carry on through the introductory tutorial. However if you are new to programming or R then we would recommend you spend a little time looking at the basics of R programming with some of the online tutorials such as [DataCamp](https://www.datacamp.com/) or the [R Studio](https://www.rstudio.com/online-learning/) resources.
+
 ## Working with the `ccd` object
 
 Data from the HIC project is shared in XML format from each site, and then re-assembled into an RData file which contains a single object that we normally call `ccd`. You will be provided with a copy of this data, or be using the raw data on the UCL IDHS.
