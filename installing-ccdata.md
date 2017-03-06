@@ -80,6 +80,8 @@ install.packages("cleanEHR")
 library(cleanEHR)               # loads cleanEHR
 ```
 
+You can see more information on the cleanEHR package [here](https://github.com/CC-HIC/cleanEHR).
+
 ## Installing from CRAN
 
 Within R Studio hit the Install option with the Packages tab and type `cleanEHR` into the search box. This will automatically install the latest version of cleanEHR and all dependencies.
