@@ -72,92 +72,17 @@ install.packages("devtools")    # installs devtools from CRAN
 library(devtools)               # loads devtools
 ```
 
-Once `devtools` is installed and made available, you can then pull the latest version of `ccdata` onto your machine:
+Once `devtools` is installed and made available, you will then need to install `cleanEHR`
 
-### Potential Issues
-
-You may be asked to install additional build tools at this point - hit 'Yes'
-
-_If you recieve an error in the form of_:
-
-```{r github, eval=TRUE, echo=FALSE} 
-WARNING: Rtools is required to build R packages, but is not currently installed.
-
-Please download and install Rtools 3.4 from http://cran.r-project.org/bin/windows/Rtools/.
-Error: Could not find build tools necessary to build ccdata
-```
-
-Download [Rtools](http://cran.r-project.org/bin/windows/Rtools/). If you have installed R version 3.3.x, download and run Rtools33.exe. If you have installed R version 3.2.x or lower, do not use Rtools33.exe but rather choose the most recent "frozen" version that supports the version of R you have installed.
-
-On Mac, install the Xcode command line tools.
-On Linux, install the R development package, usually called r-devel or r-base-dev.
-
-Install R tools - anywhere is fine though within the Program Files/R directory seems cleanest.
-
-During the Rtools install:
-
-* Hit tick-box for 'Extras to build 64 bit R: TCL/TK' (assuming you're running 64bit, otherwise 32bit).
-* Check the option to edit the system PATH
-
-![](https://camo.githubusercontent.com/6fc0ce483a14c736ed4aa6da88cf8a0f972b5564/68747470733a2f2f7261772e6769746875622e636f6d2f77696b692f7374616e2d6465762f727374616e2f656469747061746872746f6f6c732e706e67)
-
-Check if Rtools can be used in R:
-
-1. Close the current R session
-2. Open a new R session
-3. Check by typing `Sys.getenv("PATH")` to see if Rtools is included in system path. In the following output you should see `c:\\Rtools\\bin` and `c:\\Rtools\\gcc-4.x-y\\bin` or the equivalent depending on your installation destination.
-    * If these two do not appear ensure you followed the above instructions
-    * The simplest option if there has been a mistake or error is to uninstall then re-install Rtools
-
-Installing `ccdata`
-
-Once R tools is installed hit the `Install` option under the `Packages` tab on the bottom-right window. Then type 'chron' into the Packages text space - ensuring that you're installing from Repository (CRAN, CRANextra).
-Also add 'yaml', 'scales', 'tibble', 'lazyeval' and 'gtable' if these are not already installed.
-
-Once this has loaded select the following Packages from the `packages` tab on the bottom-right window:
-
-* devtools
-* yaml
-* chron
-* compiler
-* datasets
-* tcltk
-* tools
-* utils
-* gtable
-* scales
-* lazyeval
-* tibble
-
-Alternatively, copy-paste the following into the R console. 
-
-```
-install.packages(c("devtools", "yaml", "chron", "compiler", "datasets", "tcltk", "tools", "utils"))
-```
-
-Ensure these all load correctly
-
-Then enter:
 
 ```{r} 
-install_github("UCL-HIC/ccdata")
+install.packages("cleanEHR")
 ```
 
-It is possible other Packages will be required for ccdata to install properly; if you recieve an error message the required Package will be highlighted in the error code. Simple install this Package using the method above, reload the required Packages and proceed with the ccdata installation.
-
-Finally, load the `ccdata` data
-
-```{r} 
-library(ccdata)
-```
 ## Installing from CRAN
 
-** NOT CURRENTLY AVAILABLE **
-
-```
-install.packages("cc-data")
-```
+Within R Studio hit the Install option with the Packages tab and type `cleanEHR` into the search box. This will automatically install the latest version of cleanEHR and all dependencies.
 
 ---
 
-[Next](using-ccdata)
+[Next](using-cleanEHR)
